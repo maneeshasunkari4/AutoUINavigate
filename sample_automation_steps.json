@@ -1,0 +1,42 @@
+{
+  "exePath": "C:\\Windows\\notepad.exe",
+  "launchWaitTimeMs": 2000,
+  "reportOutputPath": "AutomationReport.docx",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "description": "Click File menu",
+      "action": "Click",
+      "elementType": "MenuItem",
+      "searchCriteria": {
+        "name": "File"
+      },
+      "waitTimeMs": 500,
+      "takeScreenshot": true,
+      "screenshotCaption": "Step 1: File menu clicked"
+    },
+    {
+      "stepNumber": 2,
+      "description": "Type sample text",
+      "action": "Type",
+      "elementType": "TextBox",
+      "searchCriteria": {
+        "className": "Edit"
+      },
+      "inputText": "Hello from UIAutoExeNavigator!\nThis is an automated test.",
+      "waitTimeMs": 500,
+      "takeScreenshot": true,
+      "screenshotCaption": "Step 2: Text entered"
+    },
+    {
+      "stepNumber": 3,
+      "description": "Wait for user interaction",
+      "action": "Wait",
+      "elementType": "Window",
+      "searchCriteria": {},
+      "waitTimeMs": 2000,
+      "takeScreenshot": true,
+      "screenshotCaption": "Step 3: Final state"
+    }
+  ]
+}
